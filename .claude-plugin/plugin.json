@@ -1,0 +1,12 @@
+{
+  "name": "restart",
+  "version": "1.0.0",
+  "description": "Claude Code 의도적 재시작 - 세션 유지 + 사유 컨텍스트 주입",
+  "author": {
+    "name": "ah0",
+    "url": "https://github.com/kwonah0"
+  },
+  "repository": "https://github.com/kwonah0/restart",
+  "license": "MIT",
+  "keywords": ["restart", "session", "claude-loop"]
+}
